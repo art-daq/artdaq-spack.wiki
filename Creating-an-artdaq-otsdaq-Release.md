@@ -37,5 +37,5 @@
 
 1. Check out https://github.com/art-daq/daq-docker on a node that is capable of running Docker (or Podman)
 1. Update `run_update_docker.sh` for the bundle versions used
-1. Run run_update_docker.sh. If building multiple dependency bundles, it is often a good idea to use the control variables ("doArtdaqBuild=1") to perform one build at a time
+1. Run `run_update_docker.sh`. If building multiple dependency bundles, it is often a good idea to use the control variables ("doArtdaqBuild=1") to perform one build at a time
 1. Update the Github Docker images by running the daq-docker CI jobs manually
