@@ -1,6 +1,6 @@
 # Preparing artdaq bundle
 
-1. Prepare an artdaq software area: `quick-spack-start.sh --develop -w`
+1. Prepare an artdaq software area using the [quick-spack-start.sh](https://github.com/art-daq/artdaq-demo/blob/develop/tools/quick-spack-start.sh) script: `quick-spack-start.sh --develop -w`
    * Make sure that you have repositories checked out read-write (`git remote set-url origin git@github.com:art-daq/pkg.git`)
 1. Determine tags to use for each package: https://semver.org
    * Packages may not have diff relative to last tag, in that case only `artdaq` *must* be tagged regardless
@@ -12,7 +12,7 @@
 
 # Preparing otsdaq bundle
 
-1. Prepare an otsdaq software area: `ots-quick-spack-start.sh --develop -w`
+1. Prepare an otsdaq software area using the [ots-quick-spack-start.sh](https://github.com/art-daq/otsdaq-demo/blob/develop/tools/ots-quick-spack-start.sh) script: `ots-quick-spack-start.sh --develop -w`
    * Make sure that you have repositories checked out read-write (`git remote set-url origin git@github.com:art-daq/pkg.git`)
 1. Determine tags to use for each package: https://semver.org
    * Packages may not have diff relative to last tag, in that case only `otsdaq` *must* be tagged regardless
