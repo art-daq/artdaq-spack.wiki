@@ -8,6 +8,7 @@
 1. Edit the Spack package configuration file in the artdaq-spack repository. Add a `version(v4_02_00, commit="")` block, using the commit hash from `git show`
    * Make sure to commit and push the changes to artdaq-spack
 1. Add a `when("@v4_01_00")` block to https://github.com/art-daq/artdaq-spack/blob/develop/packages/artdaq-suite/package.py, with the appropriate tags for each package (this can be used for tracking progress while tagging, as well)
+1. Update the squals array if introducing a new art-suite version
 1. Tag the https://github.com/art-daq/artdaq-spack repository with a bundle-version tag (e.g. artdaq-v4_02_00)
 
 # Preparing otsdaq bundle
@@ -20,6 +21,8 @@
 1. Edit the Spack package configuration file in the artdaq-spack repository. Add a `version(v4_02_00, commit="")` block, using the commit hash from `git show`
    * Make sure to commit and push the changes to artdaq-spack
 1. Add a `when("@v4_01_00")` block to https://github.com/art-daq/artdaq-spack/blob/develop/packages/otsdaq-suite/package.py, with the appropriate tags for each package (this can be used for tracking progress while tagging, as well)
+1. Update the squals array if introducing a new art-suite version
+1. Update the artdaq qualifier list with the new artdaq version
 1. Tag the https://github.com/art-daq/artdaq-spack repository with a bundle-version tag (e.g. otsdaq-v4_02_00)
 
 # Updating Github Project
