@@ -6,6 +6,7 @@
    * Packages may not have diff relative to last tag, in that case only `artdaq` *must* be tagged regardless
 1. Tag each package with the release version: `vi CMakeLists.txt;git commit -am"Update package version";git tag v4_02_00`
 1. Edit the Spack package configuration file in the artdaq-spack repository. Add a `version(v4_02_00, commit="")` block, using the commit hash from `git show`
+   * If API changes are made, make sure to reflect this in the package.py files (e.g. `depends_on("artdaq-core@:v4_99_00", when="@:v4_99_00")`)
    * Make sure to commit and push the changes to artdaq-spack
 1. Add a `when("@v4_01_00")` block to https://github.com/art-daq/artdaq-spack/blob/develop/packages/artdaq-suite/package.py, with the appropriate tags for each package (this can be used for tracking progress while tagging, as well)
 1. Update the squals array if introducing a new art-suite version
@@ -19,6 +20,7 @@
    * Packages may not have diff relative to last tag, in that case only `otsdaq` *must* be tagged regardless
 1. Tag each package with the release version: `vi CMakeLists.txt;git commit -am"Update package version";git tag v4_02_00`
 1. Edit the Spack package configuration file in the artdaq-spack repository. Add a `version(v4_02_00, commit="")` block, using the commit hash from `git show`
+   * If API changes are made, make sure to reflect this in the package.py files (e.g. `depends_on("otsdaq@:v4_99_00", when="@:v4_99_00")`)
    * Make sure to commit and push the changes to artdaq-spack
 1. Add a `when("@v4_01_00")` block to https://github.com/art-daq/artdaq-spack/blob/develop/packages/otsdaq-suite/package.py, with the appropriate tags for each package (this can be used for tracking progress while tagging, as well)
 1. Update the squals array if introducing a new art-suite version
