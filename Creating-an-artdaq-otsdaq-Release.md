@@ -4,7 +4,7 @@
    * Make sure that you have repositories checked out read-write (`git remote set-url origin git@github.com:art-daq/pkg.git`)
 1. Determine tags to use for each package: https://semver.org
    * Packages may not have diff relative to last tag, in that case only `artdaq` *must* be tagged regardless
-1. Tag each package with the release version, merge into `stable` branch: `vi CMakeLists.txt;git commit -am"Update package version";git checkout stable;git merge develop;git tag v4_02_00`
+1. Tag each package with the release version: `vi CMakeLists.txt;git commit -am"Update package version";git tag v4_02_00`
 1. Edit the Spack package configuration file in the artdaq-spack repository. Add a `version(v4_02_00, commit="")` block, using the commit hash from `git show`
    * Make sure to commit and push the changes to artdaq-spack
 1. Add a `when("@v4_01_00")` block to https://github.com/art-daq/artdaq-spack/blob/main/packages/artdaq-suite/package.py, with the appropriate tags for each package (this can be used for tracking progress while tagging, as well)
@@ -16,7 +16,7 @@
    * Make sure that you have repositories checked out read-write (`git remote set-url origin git@github.com:art-daq/pkg.git`)
 1. Determine tags to use for each package: https://semver.org
    * Packages may not have diff relative to last tag, in that case only `otsdaq` *must* be tagged regardless
-1. Tag each package with the release version, merge into `stable` branch: `vi CMakeLists.txt;git commit -am"Update package version";git checkout stable;git merge develop;git tag v4_02_00`
+1. Tag each package with the release version: `vi CMakeLists.txt;git commit -am"Update package version";git tag v4_02_00`
 1. Edit the Spack package configuration file in the artdaq-spack repository. Add a `version(v4_02_00, commit="")` block, using the commit hash from `git show`
    * Make sure to commit and push the changes to artdaq-spack
 1. Add a `when("@v4_01_00")` block to https://github.com/art-daq/artdaq-spack/blob/main/packages/otsdaq-suite/package.py, with the appropriate tags for each package (this can be used for tracking progress while tagging, as well)
