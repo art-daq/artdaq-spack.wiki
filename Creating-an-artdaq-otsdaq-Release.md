@@ -41,6 +41,7 @@
 # Creating Release Notes
 
 1. Create Github Releases for each tagged package, using the auto-generated release notes
+1. Send a release announcement email to artdaq-users and otsdaq_users. If desired, add details about the major features of the release, and link to the newly-created view on the Github tracking project.
 
 # Deploying Release
 
